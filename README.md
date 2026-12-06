@@ -41,6 +41,6 @@ and more visit https://www.koalaaufpillen.de/
 
 ## 💊 Spotify
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=1166828714&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=8003fc&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=1166828714&redirect=true)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=1166828714&cover_image=true&theme=spotify-embed&show_offline=false&background_color=0d1117&interchange=false&profanity=false&hide_remaster=false&bar_color=7c5bba&bar_color_cover=true&mode=light)](https://spotify-github-profile.kittinanx.com/api/view?uid=1166828714&redirect=true)
 
 ![68747470733a2f2f736e616b656769746875622e70616765732e6465762f6769746875622d636f6e747269627574696f6e2d677269642d736e616b652e737667](https://github.com/user-attachments/assets/e0705dae-fd88-4a10-87e7-b9ab2c8f1cc9)
