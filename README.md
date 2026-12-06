@@ -6,7 +6,7 @@
 🟣 TecMon.app [Click me!](https://www.TecMon.app)  <br>
 
 ## 💊 Currently on hold
-✖️ Luvvies: [Click me!](https://github.com/KOALAaufPILLEN/tecmon/) <br>
+✖️ Luvvies: [Click me!](https://www.luvvies.de) <br>
 ✖️ KOALAOptimizer: ([Click me!](https://github.com/KOALAaufPILLEN/KOALAOptimizer))  <br>
 
 ## 💊 Working on
