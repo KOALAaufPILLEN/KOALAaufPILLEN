@@ -1,18 +1,18 @@
-<img src="https://github-production-user-asset-6210df.s3.amazonaws.com/92574026/279686451-f802b164-ba24-440d-a848-c8ec7c30fcaf.png" align="right" width="250">
+<img src="https://github-production-user-asset-6210df.s3.amazonaws.com/92574026/279686451-f802b164-ba24-440d-a848-c8ec7c30fcaf.png" align="right" width="250">  <br>
 
 ## 💊 Websites:
-🟣 KOALAaufPILLEN.de: [Click me!](https://www.KOALAaufPILLEN.de)
-🟣 TecMon.online [Click me!](https://www.TecMon.online)
-🟣 TecMon.app [Click me!](https://www.TecMon.app)
+🟣 KOALAaufPILLEN.de: [Click me!](https://www.KOALAaufPILLEN.de)  <br>
+🟣 TecMon.online [Click me!](https://www.TecMon.online)  <br>
+🟣 TecMon.app [Click me!](https://www.TecMon.app)  <br>
 
 ## 💊 Currently on hold
-✖️ Luvvies: [Click me!](https://github.com/KOALAaufPILLEN/tecmon/)
-✖️ KOALAOptimizer: ([Click me!](https://github.com/KOALAaufPILLEN/KOALAOptimizer))
+✖️ Luvvies: [Click me!](https://github.com/KOALAaufPILLEN/tecmon/) <br>
+✖️ KOALAOptimizer: ([Click me!](https://github.com/KOALAaufPILLEN/KOALAOptimizer))  <br>
 
 ## 💊 Working on
-🟣 TecMon Website (Closed Beta): [Click me!](https://github.com/KOALAaufPILLEN/tecmon/)
-🟣 TecMon Companion (Open Beta): [Click me!](https://github.com/KOALAaufPILLEN/tecmon-companion/)
-🟣 Steam Tool KoalaSleep (Closed Pre Alpha Stage): [Click me!](https://github.com/KOALAaufPILLEN/KoalaSleep)
+🟣 TecMon Website (Closed Beta): [Click me!](https://github.com/KOALAaufPILLEN/tecmon/) <br>
+🟣 TecMon Companion (Open Beta): [Click me!](https://github.com/KOALAaufPILLEN/tecmon-companion/) <br>
+🟣 Steam Tool KoalaSleep (Closed Pre Alpha Stage): [Click me!](https://github.com/KOALAaufPILLEN/KoalaSleep) <br>
 
 ## 💊 Social Media
 🟣 Steam:                        https://steamcommunity.com/id/KOALAaufPILLEN <br>
